@@ -1,15 +1,34 @@
 <div align="center">
 
-# 🤖📈 Awesome Claude Trading
+<a href="https://github.com/RitOnchain/awesome-claude-trading">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img alt="Awesome Claude Trading: learn quant trading from zero, with Claude as your tutor, coder and risk manager" src="assets/banner-light.png" width="100%">
+  </picture>
+</a>
 
-### Learn quant trading from zero, with Claude as your tutor, coder and skeptical risk manager.
+<br/>
 
-**Learning maps · 44 strategies in plain English · runnable Python · honest backtesting · Claude Code setups · one-click “Ask Claude” buttons on every page**
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
+[![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
+[![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](strategies/README.md)
+[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.md)
+[![Prompts](https://img.shields.io/badge/Claude_prompts-100-D97757?style=flat-square&logo=claude&logoColor=white)](claude/prompts.md)
+[![License](https://img.shields.io/badge/license-MIT_%2B_CC_BY_4.0-1F1E1D?style=flat-square)](LICENSE)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
 [![Learn the maths](https://img.shields.io/badge/Learn_the_maths-hft.md-1f7a5a?style=for-the-badge)](https://hft.md)
 [![Claude Code tools](https://img.shields.io/badge/Claude_Code_tools-quants.md-2b4c7e?style=for-the-badge)](https://quants.md)
-[![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=for-the-badge&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
+
+**[🗺️ Learning map](learning-map/README.md)** &nbsp;·&nbsp;
+**[📈 Strategies](strategies/README.md)** &nbsp;·&nbsp;
+**[🧪 Code](code/README.md)** &nbsp;·&nbsp;
+**[🤖 Claude](claude/README.md)** &nbsp;·&nbsp;
+**[🧯 Backtesting](backtesting/README.md)** &nbsp;·&nbsp;
+**[🪙 On-chain](onchain/README.md)** &nbsp;·&nbsp;
+**[🎯 Interviews](interview-prep/README.md)**
+
+<sub>⭐ If this helps you, star the repo so others can find it, and follow <a href="https://x.com/RitOnchain">@RitOnchain</a> for a new free resource almost every day.</sub>
 
 </div>
 
@@ -130,6 +149,8 @@ If this helped you, **star the repo** (it helps others find it) and **[follow @R
 ## ⚖️ License & disclaimer
 
 Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit **@RitOnchain** with a link back. See [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md). **Nothing here is financial advice.** Trading involves risk of loss; paper-trade first.
+
+<sub>Unofficial community project. Not affiliated with or endorsed by Anthropic. Claude and the Claude logo are trademarks of Anthropic, PBC.</sub>
 
 ---
 
