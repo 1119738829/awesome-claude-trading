@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 <a href="https://github.com/RitOnchain/awesome-claude-trading">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
