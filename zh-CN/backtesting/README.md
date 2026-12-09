@@ -33,7 +33,7 @@
 - [backtest-skeptic agent](https://quants.md/agents/backtest-skeptic/)：通过 / 修改 / 否决的评审
 - [lookahead-bias-check hook](https://quants.md/hooks/lookahead-bias-check/)：标记可能泄露未来信息的代码
 
-它们如何配合使用，见 [Claude 工作流](../../claude/workflows.md)。
+它们如何配合使用，见 [Claude 工作流](../claude/workflows.md)。
 
 ## 学习背后的统计学
 
@@ -48,7 +48,7 @@
 
 <div align="center">
 
-**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../../claude/README.md)**
+**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

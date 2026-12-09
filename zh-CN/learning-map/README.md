@@ -130,7 +130,7 @@ flowchart TD
 
 **目标：**先活下来，收益是之后的事。
 
-- 阅读：[仓位管理](../../risk/position-sizing.md) · [凯利公式](../../risk/kelly.md) · [回撤与崩盘](../../risk/drawdowns-and-crashes.md)
+- 阅读：[仓位管理](../risk/position-sizing.md) · [凯利公式](../risk/kelly.md) · [回撤与崩盘](../risk/drawdowns-and-crashes.md)
 - 数学：[第 20 课 · 凯利](https://hft.md/learn/kelly/) · [破产风险](https://hft.md/formulas/risk/risk-of-ruin/) · [顶级基金如何熬过崩盘](https://hft.md/crash/)
 - 运行：`python code/strategies/volatility_targeting.py --synthetic`
 
@@ -144,10 +144,10 @@ flowchart TD
 
 **目标：**把 Claude Code 当作研究助手，同时不让它伤害你。
 
-- [Claude Code 入门](../../claude/getting-started.md) → [工作流](../../claude/workflows.md) → [提示词](../claude/prompts.md)
-- 添加数据/券商工具：[MCP 服务器、技能与智能体](../../claude/mcp-skills-agents.md)（精选自 [quants.md](https://quants.md)）
-- 在连接任何券商**之前**先装好护栏：[安全护栏](../../claude/guardrails.md)
-- 把 [CLAUDE.md 模板](../../claude/templates/CLAUDE.md) 放进你的项目
+- [Claude Code 入门](../claude/getting-started.md) → [工作流](../claude/workflows.md) → [提示词](../claude/prompts.md)
+- 添加数据/券商工具：[MCP 服务器、技能与智能体](../claude/mcp-skills-agents.md)（精选自 [quants.md](https://quants.md)）
+- 在连接任何券商**之前**先装好护栏：[安全护栏](../claude/guardrails.md)
+- 把 [CLAUDE.md 模板](../claude/templates/CLAUDE.md) 放进你的项目
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E9%98%85%E8%AF%BB%20zh-CN%2Fclaude%2Fworkflows.md%E3%80%82%E7%84%B6%E5%90%8E%E7%94%A8%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%20SPY%E3%80%81TLT%20%E5%92%8C%20GLD%20%E7%9A%84%E7%AE%80%E5%8D%95%E8%B6%8B%E5%8A%BF%E8%B7%9F%E8%B8%AA%E6%83%B3%E6%B3%95%EF%BC%8C%E5%B8%A6%E6%88%91%E8%B5%B0%E5%AE%8C%E5%B7%A5%E4%BD%9C%E6%B5%81%201%EF%BC%88%E4%BB%8E%E6%83%B3%E6%B3%95%E5%88%B0%E8%A7%84%E6%A0%BC%EF%BC%89%E3%80%82%E4%B8%80%E6%AC%A1%E9%97%AE%E6%88%91%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%EF%BC%8C%E6%8A%8A%E8%A7%84%E6%A0%BC%E5%86%99%E5%85%A5%20my-strategy-spec.md%EF%BC%8C%E7%84%B6%E5%90%8E%E7%94%A8%20code%2Fqtlib.py%20%E5%9C%A8%E6%96%B0%E6%96%87%E4%BB%B6%E4%B8%AD%E5%AE%9E%E7%8E%B0%E5%B9%B6%E8%BF%90%E8%A1%8C%E5%9B%9E%E6%B5%8B%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -186,7 +186,7 @@ flowchart TD
 
 <div align="center">
 
-**[🗺️ 学习路线](README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../../claude/README.md)**
+**[🗺️ 学习路线](README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

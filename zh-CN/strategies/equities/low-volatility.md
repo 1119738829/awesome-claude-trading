@@ -80,7 +80,7 @@ python code/strategies/low_volatility.py --plot      # 保存资金曲线 PNG
 
 Ang, A., Hodrick, R., Xing, Y. & Zhang, X. (2006). *The Cross-Section of Volatility and Expected Returns.* Journal of Finance, 61(1). See also Baker, Bradley & Wurgler (2011), Financial Analysts Journal.
 
-<sub>在 Google Scholar 或 SSRN 搜索标题可找到免费版本。也可以用 [strategy-from-paper 工作流](../../../claude/workflows.md#2-paper--rules) 让 Claude 总结。</sub>
+<sub>在 Google Scholar 或 SSRN 搜索标题可找到免费版本。也可以用 [strategy-from-paper 工作流](../../claude/workflows.md#2-论文--规则) 让 Claude 总结。</sub>
 
 ## 🔗 相关策略
 
@@ -97,7 +97,7 @@ Ang, A., Hodrick, R., Xing, Y. & Zhang, X. (2006). *The Cross-Section of Volatil
 
 <div align="center">
 
-**[🗺️ 学习路线](../../learning-map/README.md)** · **[🏠 首页](../../../README.zh-CN.md)** · **[📈 策略](../README.md)** · **[🤖 用 Claude 做交易](../../../claude/README.md)**
+**[🗺️ 学习路线](../../learning-map/README.md)** · **[🏠 首页](../../../README.zh-CN.md)** · **[📈 策略](../README.md)** · **[🤖 用 Claude 做交易](../../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

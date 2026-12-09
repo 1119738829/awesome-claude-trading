@@ -41,8 +41,8 @@
 
 ### ペーパートレードの前に
 - [ ] キルスイッチのルールを書いた（最大ドローダウン、1 日の最大損失、何が起きたら自分の誤りと認めるか）
-- [ ] ポジションサイズのルールを決めた（[サイズのガイド](../../risk/position-sizing.md)）
-- [ ] Claude が証券会社に触れられるなら、ガードレールを導入した（[ガードレール](../../claude/guardrails.md)）
+- [ ] ポジションサイズのルールを決めた（[サイズのガイド](../risk/position-sizing.md)）
+- [ ] Claude が証券会社に触れられるなら、ガードレールを導入した（[ガードレール](../claude/guardrails.md)）
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=ja%2Fbacktesting%2Fchecklist.md%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%AC%A1%E3%81%AB%20code%2Fstrategies%2Fmomentum_cross_sectional.py%20%E3%82%92%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E5%90%84%E9%A0%85%E7%9B%AE%E3%81%A8%E7%85%A7%E3%82%89%E3%81%97%E5%90%88%E3%82%8F%E3%81%9B%E3%80%81%E5%90%88%E6%A0%BC%20%2F%20%E4%B8%8D%E5%90%88%E6%A0%BC%20%2F%20%E8%A9%B2%E5%BD%93%E3%81%AA%E3%81%97%E3%82%92%201%20%E8%A1%8C%E3%81%AE%E7%90%86%E7%94%B1%E4%BB%98%E3%81%8D%E3%81%A7%E7%A4%BA%E3%81%97%E3%80%81%E4%B8%8D%E5%90%88%E6%A0%BC%E3%81%AE%E9%A0%85%E7%9B%AE%E3%81%94%E3%81%A8%E3%81%AB%E5%85%B7%E4%BD%93%E7%9A%84%E3%81%AA%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%89%E6%9B%B4%E3%82%92%E6%8F%90%E6%A1%88%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -54,7 +54,7 @@
 
 <div align="center">
 
-**[🗺️ 学習マップ](../learning-map/README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
+**[🗺️ 学習マップ](../learning-map/README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

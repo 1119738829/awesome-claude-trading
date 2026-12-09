@@ -41,8 +41,8 @@
 
 ### 模拟交易之前
 - [ ] 写好熔断规则（最大回撤、每日最大亏损、什么能证明我错了）
-- [ ] 确定了仓位规则（[仓位指南](../../risk/position-sizing.md)）
-- [ ] 如果 Claude 能接触券商，已安装护栏（[安全护栏](../../claude/guardrails.md)）
+- [ ] 确定了仓位规则（[仓位指南](../risk/position-sizing.md)）
+- [ ] 如果 Claude 能接触券商，已安装护栏（[安全护栏](../claude/guardrails.md)）
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E9%98%85%E8%AF%BB%20zh-CN%2Fbacktesting%2Fchecklist.md%E3%80%82%E7%84%B6%E5%90%8E%E5%AF%B9%E7%85%A7%E6%B8%85%E5%8D%95%E7%9A%84%E6%AF%8F%E4%B8%80%E9%A1%B9%E5%AE%A1%E6%9F%A5%20code%2Fstrategies%2Fmomentum_cross_sectional.py%EF%BC%8C%E6%AF%8F%E9%A1%B9%E6%A0%87%E6%B3%A8%E9%80%9A%E8%BF%87%20%2F%20%E4%B8%8D%E9%80%9A%E8%BF%87%20%2F%20%E4%B8%8D%E9%80%82%E7%94%A8%E5%B9%B6%E9%99%84%E4%B8%80%E5%8F%A5%E7%90%86%E7%94%B1%EF%BC%8C%E5%B9%B6%E4%B8%BA%E6%AF%8F%E4%B8%AA%E4%B8%8D%E9%80%9A%E8%BF%87%E9%A1%B9%E6%8F%90%E5%87%BA%E5%85%B7%E4%BD%93%E7%9A%84%E4%BB%A3%E7%A0%81%E4%BF%AE%E6%94%B9%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -54,7 +54,7 @@
 
 <div align="center">
 
-**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../../claude/README.md)**
+**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

@@ -33,7 +33,7 @@ Claude Code の中で自動化したい？ quants.md に既製のコンポーネ
 - [backtest-skeptic agent](https://quants.md/agents/backtest-skeptic/)：合格 / 要修正 / 却下のレビュー
 - [lookahead-bias-check hook](https://quants.md/hooks/lookahead-bias-check/)：未来を漏らしうるコードに印を付ける
 
-組み合わせ方は [Claude のワークフロー](../../claude/workflows.md)をご覧ください。
+組み合わせ方は [Claude のワークフロー](../claude/workflows.md)をご覧ください。
 
 ## 背景にある統計を学ぶ
 
@@ -48,7 +48,7 @@ Claude Code の中で自動化したい？ quants.md に既製のコンポーネ
 
 <div align="center">
 
-**[🗺️ 学習マップ](../learning-map/README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
+**[🗺️ 学習マップ](../learning-map/README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

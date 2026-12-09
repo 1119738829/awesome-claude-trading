@@ -77,7 +77,7 @@ python code/strategies/turn_of_month.py --plot      # 資産曲線を PNG で保
 
 Ariel, R. A. (1987). *A Monthly Effect in Stock Returns.* Journal of Financial Economics, 18(1). Also Lakonishok & Smidt (1988), Review of Financial Studies.
 
-<sub>タイトルを Google Scholar や SSRN で検索すると無料版が見つかります。[strategy-from-paper ワークフロー](../../../claude/workflows.md#2-paper--rules)で Claude に要約してもらうこともできます。</sub>
+<sub>タイトルを Google Scholar や SSRN で検索すると無料版が見つかります。[strategy-from-paper ワークフロー](../../claude/workflows.md#2-論文--ルール)で Claude に要約してもらうこともできます。</sub>
 
 ## 🔗 関連する戦略
 
@@ -94,7 +94,7 @@ Ariel, R. A. (1987). *A Monthly Effect in Stock Returns.* Journal of Financial E
 
 <div align="center">
 
-**[🗺️ 学習マップ](../../learning-map/README.md)** · **[🏠 ホーム](../../../README.ja.md)** · **[📈 戦略](../README.md)** · **[🤖 トレードのための Claude](../../../claude/README.md)**
+**[🗺️ 学習マップ](../../learning-map/README.md)** · **[🏠 ホーム](../../../README.ja.md)** · **[📈 戦略](../README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

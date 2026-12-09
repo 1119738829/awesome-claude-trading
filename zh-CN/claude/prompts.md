@@ -3,7 +3,7 @@
 > [!NOTE]
 > 本页由英文原文翻译而来。如有出入，以[英文原文](../../claude/prompts.md)为准。
 
-<sub>[Claude](../../claude/README.md)</sub>
+<sub>[Claude](README.md)</sub>
 
 # 💬 100 个用 Claude 做交易的可复制提示词
 
@@ -167,7 +167,7 @@
 
 <div align="center">
 
-**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../../claude/README.md)**
+**[🗺️ 学习路线](../learning-map/README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

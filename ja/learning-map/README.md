@@ -130,7 +130,7 @@ flowchart TD
 
 **目標：**生き残ること。リターンはその後。
 
-- 読む：[ポジションサイズ](../../risk/position-sizing.md) · [ケリー基準](../../risk/kelly.md) · [ドローダウンと暴落](../../risk/drawdowns-and-crashes.md)
+- 読む：[ポジションサイズ](../risk/position-sizing.md) · [ケリー基準](../risk/kelly.md) · [ドローダウンと暴落](../risk/drawdowns-and-crashes.md)
 - 数学：[レッスン 20 · ケリー](https://hft.md/learn/kelly/) · [破産確率](https://hft.md/formulas/risk/risk-of-ruin/) · [一流ファンドはどう暴落を乗り切るか](https://hft.md/crash/)
 - 実行：`python code/strategies/volatility_targeting.py --synthetic`
 
@@ -144,10 +144,10 @@ flowchart TD
 
 **目標：**Claude Code を、害を与えさせずにリサーチアシスタントとして使う。
 
-- [Claude Code 入門](../../claude/getting-started.md) → [ワークフロー](../../claude/workflows.md) → [プロンプト](../claude/prompts.md)
-- データ・証券会社のツールを追加：[MCP サーバー、スキル、エージェント](../../claude/mcp-skills-agents.md)（[quants.md](https://quants.md) から厳選）
-- 証券会社に接続する**前に**ガードレールを導入：[ガードレール](../../claude/guardrails.md)
-- [CLAUDE.md テンプレート](../../claude/templates/CLAUDE.md)をプロジェクトに置く
+- [Claude Code 入門](../claude/getting-started.md) → [ワークフロー](../claude/workflows.md) → [プロンプト](../claude/prompts.md)
+- データ・証券会社のツールを追加：[MCP サーバー、スキル、エージェント](../claude/mcp-skills-agents.md)（[quants.md](https://quants.md) から厳選）
+- 証券会社に接続する**前に**ガードレールを導入：[ガードレール](../claude/guardrails.md)
+- [CLAUDE.md テンプレート](../claude/templates/CLAUDE.md)をプロジェクトに置く
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=ja%2Fclaude%2Fworkflows.md%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%AC%A1%E3%81%AB%20SPY%E3%80%81TLT%E3%80%81GLD%20%E3%81%AE%E7%B0%A1%E5%8D%98%E3%81%AA%E3%83%88%E3%83%AC%E3%83%B3%E3%83%89%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E3%81%AE%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%81%A7%E3%80%81%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%95%E3%83%AD%E3%83%BC%201%EF%BC%88%E3%82%A2%E3%82%A4%E3%83%87%E3%82%A2%E3%81%8B%E3%82%89%E4%BB%95%E6%A7%98%E3%81%B8%EF%BC%89%E3%82%92%E4%B8%80%E7%B7%92%E3%81%AB%E9%80%B2%E3%82%81%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E8%B3%AA%E5%95%8F%E3%81%AF%201%20%E3%81%A4%E3%81%9A%E3%81%A4%E3%80%81%E4%BB%95%E6%A7%98%E3%81%AF%20my-strategy-spec.md%20%E3%81%AB%E6%9B%B8%E3%81%8D%E3%80%81%E3%81%9D%E3%81%AE%E3%81%82%E3%81%A8%20code%2Fqtlib.py%20%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E6%96%B0%E3%81%97%E3%81%84%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%A7%E3%83%90%E3%83%83%E3%82%AF%E3%83%86%E3%82%B9%E3%83%88%E3%82%92%E5%AE%9F%E8%A3%85%E3%83%BB%E5%AE%9F%E8%A1%8C%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -186,7 +186,7 @@ Jane Street、Citadel、Optiver、HRT、SIG を目指すなら → **[面接対�
 
 <div align="center">
 
-**[🗺️ 学習マップ](README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
+**[🗺️ 学習マップ](README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

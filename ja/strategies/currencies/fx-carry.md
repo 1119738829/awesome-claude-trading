@@ -64,7 +64,7 @@
 
 Lustig, H., Roussanov, N. & Verdelhan, A. (2011). *Common Risk Factors in Currency Markets.* Review of Financial Studies, 24(11).
 
-<sub>タイトルを Google Scholar や SSRN で検索すると無料版が見つかります。[strategy-from-paper ワークフロー](../../../claude/workflows.md#2-paper--rules)で Claude に要約してもらうこともできます。</sub>
+<sub>タイトルを Google Scholar や SSRN で検索すると無料版が見つかります。[strategy-from-paper ワークフロー](../../claude/workflows.md#2-論文--ルール)で Claude に要約してもらうこともできます。</sub>
 
 ## 🔗 関連する戦略
 
@@ -81,7 +81,7 @@ Lustig, H., Roussanov, N. & Verdelhan, A. (2011). *Common Risk Factors in Curren
 
 <div align="center">
 
-**[🗺️ 学習マップ](../../learning-map/README.md)** · **[🏠 ホーム](../../../README.ja.md)** · **[📈 戦略](../README.md)** · **[🤖 トレードのための Claude](../../../claude/README.md)**
+**[🗺️ 学習マップ](../../learning-map/README.md)** · **[🏠 ホーム](../../../README.ja.md)** · **[📈 戦略](../README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

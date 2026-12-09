@@ -45,10 +45,10 @@
 - [ ] **22 日目**：[バックテストの 12 の落とし穴](../backtesting/pitfalls.md)。
 - [ ] **23 日目**：[本当に重要な指標](../backtesting/metrics.md)。どれかの戦略を `--synthetic` で実行。ノイズの上で「機能」していない？
 - [ ] **24 日目**：[事前チェックリスト](../backtesting/checklist.md)。1 つのスクリプトに適用する。
-- [ ] **25 日目**：[ポジションサイズ](../../risk/position-sizing.md) + [ケリー](../../risk/kelly.md) + [hft.md のケリーのレッスン](https://hft.md/learn/kelly/)。
-- [ ] **26 日目**：[ドローダウンと暴落](../../risk/drawdowns-and-crashes.md) + [hft.md の暴落ガイド](https://hft.md/crash/)。
-- [ ] **27 日目**：[Claude Code のセットアップ](../../claude/getting-started.md)。このリポジトリを Claude Code で開いて `/learn` を試す。
-- [ ] **28 日目**：[ワークフロー：アイデア → 仕様 → バックテスト](../../claude/workflows.md)。自分のアイデアの仕様を書く。
+- [ ] **25 日目**：[ポジションサイズ](../risk/position-sizing.md) + [ケリー](../risk/kelly.md) + [hft.md のケリーのレッスン](https://hft.md/learn/kelly/)。
+- [ ] **26 日目**：[ドローダウンと暴落](../risk/drawdowns-and-crashes.md) + [hft.md の暴落ガイド](https://hft.md/crash/)。
+- [ ] **27 日目**：[Claude Code のセットアップ](../claude/getting-started.md)。このリポジトリを Claude Code で開いて `/learn` を試す。
+- [ ] **28 日目**：[ワークフロー：アイデア → 仕様 → バックテスト](../claude/workflows.md)。自分のアイデアの仕様を書く。
 - [ ] **29 日目**：ホールドアウト付きで自分のアイデアをバックテスト。懐疑派に見てもらう：[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%AE%B9%E8%B5%A6%E3%81%AA%E3%81%84%E3%82%AF%E3%82%AA%E3%83%B3%E3%83%84%E3%81%AE%E3%83%AC%E3%83%93%E3%83%A5%E3%82%A2%E3%83%BC%E3%81%A8%E3%81%97%E3%81%A6%E6%8C%AF%E3%82%8B%E8%88%9E%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E3%83%90%E3%83%83%E3%82%AF%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E3%82%B3%E3%83%BC%E3%83%89%E3%81%A8%E7%B5%90%E6%9E%9C%E3%82%92%E8%B2%BC%E3%82%8A%E4%BB%98%E3%81%91%E3%82%8B%E3%81%AE%E3%81%A7%E3%80%81%E5%90%88%E6%A0%BC%E3%83%BB%E8%A6%81%E4%BF%AE%E6%AD%A3%E3%83%BB%E5%8D%B4%E4%B8%8B%E3%81%A8%E7%90%86%E7%94%B1%E3%80%81%E6%AC%A1%E3%81%AB%E8%A1%8C%E3%81%86%203%20%E3%81%A4%E3%81%AE%E3%83%86%E3%82%B9%E3%83%88%E3%82%92%E7%A4%BA%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)
 - [ ] **30 日目**：ペーパートレードのルールを書く：1 日の最大損失、撤退基準、何が起きたら自分が間違っていたと認めるか。🎉
 
@@ -62,7 +62,7 @@
 
 <div align="center">
 
-**[🗺️ 学習マップ](README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
+**[🗺️ 学習マップ](README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

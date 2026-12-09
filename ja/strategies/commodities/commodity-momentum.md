@@ -61,7 +61,7 @@
 
 Erb, C. B. & Harvey, C. R. (2006). *The Strategic and Tactical Value of Commodity Futures.* Financial Analysts Journal, 62(2).
 
-<sub>タイトルを Google Scholar や SSRN で検索すると無料版が見つかります。[strategy-from-paper ワークフロー](../../../claude/workflows.md#2-paper--rules)で Claude に要約してもらうこともできます。</sub>
+<sub>タイトルを Google Scholar や SSRN で検索すると無料版が見つかります。[strategy-from-paper ワークフロー](../../claude/workflows.md#2-論文--ルール)で Claude に要約してもらうこともできます。</sub>
 
 ## 🔗 関連する戦略
 
@@ -78,7 +78,7 @@ Erb, C. B. & Harvey, C. R. (2006). *The Strategic and Tactical Value of Commodit
 
 <div align="center">
 
-**[🗺️ 学習マップ](../../learning-map/README.md)** · **[🏠 ホーム](../../../README.ja.md)** · **[📈 戦略](../README.md)** · **[🤖 トレードのための Claude](../../../claude/README.md)**
+**[🗺️ 学習マップ](../../learning-map/README.md)** · **[🏠 ホーム](../../../README.ja.md)** · **[📈 戦略](../README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

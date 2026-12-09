@@ -45,10 +45,10 @@
 - [ ] **第 22 天**：[12 个回测陷阱](../backtesting/pitfalls.md)。
 - [ ] **第 23 天**：[真正重要的指标](../backtesting/metrics.md)。用 `--synthetic` 运行任一策略。它在噪声上「有效」吗？
 - [ ] **第 24 天**：[上线前检查清单](../backtesting/checklist.md)。把它应用到一个脚本上。
-- [ ] **第 25 天**：[仓位管理](../../risk/position-sizing.md) + [凯利](../../risk/kelly.md) + [hft.md 凯利课程](https://hft.md/learn/kelly/)。
-- [ ] **第 26 天**：[回撤与崩盘](../../risk/drawdowns-and-crashes.md) + [hft.md 崩盘指南](https://hft.md/crash/)。
-- [ ] **第 27 天**：[配置 Claude Code](../../claude/getting-started.md)。在 Claude Code 中打开本仓库，试试 `/learn`。
-- [ ] **第 28 天**：[工作流：想法 → 规格 → 回测](../../claude/workflows.md)。为你自己的想法写规格。
+- [ ] **第 25 天**：[仓位管理](../risk/position-sizing.md) + [凯利](../risk/kelly.md) + [hft.md 凯利课程](https://hft.md/learn/kelly/)。
+- [ ] **第 26 天**：[回撤与崩盘](../risk/drawdowns-and-crashes.md) + [hft.md 崩盘指南](https://hft.md/crash/)。
+- [ ] **第 27 天**：[配置 Claude Code](../claude/getting-started.md)。在 Claude Code 中打开本仓库，试试 `/learn`。
+- [ ] **第 28 天**：[工作流：想法 → 规格 → 回测](../claude/workflows.md)。为你自己的想法写规格。
 - [ ] **第 29 天**：用样本外数据回测你的想法。请审核员把关：[![Ask Claude](https://img.shields.io/badge/Ask_Claude-D97757?style=flat-square&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%89%AE%E6%BC%94%E4%B8%80%E4%BD%8D%E4%B8%8D%E7%95%99%E6%83%85%E9%9D%A2%E7%9A%84%E9%87%8F%E5%8C%96%E5%AE%A1%E6%A0%B8%E5%91%98%E3%80%82%E6%88%91%E4%BC%9A%E7%B2%98%E8%B4%B4%E5%9B%9E%E6%B5%8B%E4%BB%A3%E7%A0%81%E5%92%8C%E7%BB%93%E6%9E%9C%EF%BC%9B%E7%BB%99%E5%87%BA%E9%80%9A%E8%BF%87%2F%E4%BF%AE%E6%94%B9%2F%E5%90%A6%E5%86%B3%E5%8F%8A%E7%90%86%E7%94%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%A6%81%E5%81%9A%E7%9A%84%203%20%E9%A1%B9%E6%A3%80%E9%AA%8C%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 - [ ] **第 30 天**：写下你的模拟交易规则：每日最大亏损、退出标准、什么能证明你错了。🎉
 
@@ -62,7 +62,7 @@
 
 <div align="center">
 
-**[🗺️ 学习路线](README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../../claude/README.md)**
+**[🗺️ 学习路线](README.md)** · **[🏠 首页](../../README.zh-CN.md)** · **[📈 策略](../strategies/README.md)** · **[🤖 用 Claude 做交易](../claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

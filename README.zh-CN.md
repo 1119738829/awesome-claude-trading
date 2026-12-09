@@ -24,7 +24,7 @@
 **[🗺️ 学习路线](zh-CN/learning-map/README.md)** &nbsp;·&nbsp;
 **[📈 策略](zh-CN/strategies/README.md)** &nbsp;·&nbsp;
 **[🧪 代码](code/README.md)** &nbsp;·&nbsp;
-**[🤖 Claude](claude/README.md)** &nbsp;·&nbsp;
+**[🤖 Claude](zh-CN/claude/README.md)** &nbsp;·&nbsp;
 **[🧯 回测](zh-CN/backtesting/README.md)** &nbsp;·&nbsp;
 **[🪙 链上](onchain/README.md)** &nbsp;·&nbsp;
 **[🎯 面试](interview-prep/README.md)**
@@ -64,7 +64,7 @@
 | 🌱 **完全新手** | [学习路线 → 第 0 阶段](zh-CN/learning-map/README.md#第-0-阶段--入门第-1-天) | [30 天计划](zh-CN/learning-map/30-day-plan.md) |
 | 🧑‍💻 **会编程但不懂市场** | [基础知识](zh-CN/foundations/README.md) | [运行你的第一个回测](code/README.md) |
 | 📊 **交易员但不懂量化** | [策略库](zh-CN/strategies/README.md) | [回测陷阱](zh-CN/backtesting/pitfalls.md) |
-| 🤖 **为 Claude + 交易而来** | [用 Claude 做交易](claude/README.md) | [Claude Code 配置](claude/getting-started.md) |
+| 🤖 **为 Claude + 交易而来** | [用 Claude 做交易](zh-CN/claude/README.md) | [Claude Code 配置](zh-CN/claude/getting-started.md) |
 | 🎯 **准备量化面试** | [面试准备](interview-prep/README.md) | [hft.md 题库](https://hft.md/questions/) |
 | 🪙 **加密 / 链上原住民** | [链上量化](onchain/README.md) | [加密策略](zh-CN/strategies/crypto/README.md) |
 
@@ -110,12 +110,12 @@ flowchart LR
 
 ### 🧯 别骗自己
 - [回测](zh-CN/backtesting/README.md)：[12 个陷阱](zh-CN/backtesting/pitfalls.md) · [真正重要的指标](zh-CN/backtesting/metrics.md) · [上线前检查清单](zh-CN/backtesting/checklist.md)
-- [风险](risk/README.md)：[仓位管理](risk/position-sizing.md) · [凯利公式](risk/kelly.md) · [回撤与崩盘](risk/drawdowns-and-crashes.md)
+- [风险](zh-CN/risk/README.md)：[仓位管理](zh-CN/risk/position-sizing.md) · [凯利公式](zh-CN/risk/kelly.md) · [回撤与崩盘](zh-CN/risk/drawdowns-and-crashes.md)
 
 ### 🤖 用 Claude 做交易
-- [概览](claude/README.md) · [Claude Code 入门](claude/getting-started.md) · [100 个可直接复制的提示词](zh-CN/claude/prompts.md)
-- [研究工作流](claude/workflows.md)：想法 → 规格 → 回测 → 滚动前推 → 模拟盘 → 实盘
-- [MCP 服务器、技能与智能体](claude/mcp-skills-agents.md) · [安全护栏](claude/guardrails.md) · [CLAUDE.md 模板](claude/templates/CLAUDE.md)
+- [概览](zh-CN/claude/README.md) · [Claude Code 入门](zh-CN/claude/getting-started.md) · [100 个可直接复制的提示词](zh-CN/claude/prompts.md)
+- [研究工作流](zh-CN/claude/workflows.md)：想法 → 规格 → 回测 → 滚动前推 → 模拟盘 → 实盘
+- [MCP 服务器、技能与智能体](zh-CN/claude/mcp-skills-agents.md) · [安全护栏](zh-CN/claude/guardrails.md) · [CLAUDE.md 模板](zh-CN/claude/templates/CLAUDE.md)
 - 在 Claude Code 中打开本仓库后可用的斜杠命令：`/learn` `/explain` `/backtest` `/quiz` `/critique`
 
 ### 🪙 链上与加密
@@ -160,7 +160,7 @@ flowchart LR
 
 <div align="center">
 
-**[🗺️ 学习路线](zh-CN/learning-map/README.md)** · **[🏠 首页](README.zh-CN.md)** · **[📈 策略](zh-CN/strategies/README.md)** · **[🤖 用 Claude 做交易](claude/README.md)**
+**[🗺️ 学习路线](zh-CN/learning-map/README.md)** · **[🏠 首页](README.zh-CN.md)** · **[📈 策略](zh-CN/strategies/README.md)** · **[🤖 用 Claude 做交易](zh-CN/claude/README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 

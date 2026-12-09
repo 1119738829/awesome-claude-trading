@@ -3,7 +3,7 @@
 > [!NOTE]
 > このページは英語の原文を翻訳したものです。内容に相違がある場合は[英語版](../../claude/prompts.md)が優先されます。
 
-<sub>[Claude](../../claude/README.md)</sub>
+<sub>[Claude](README.md)</sub>
 
 # 💬 Claude でトレードするためのコピペ用プロンプト 100 選
 
@@ -167,7 +167,7 @@
 
 <div align="center">
 
-**[🗺️ 学習マップ](../learning-map/README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](../../claude/README.md)**
+**[🗺️ 学習マップ](../learning-map/README.md)** · **[🏠 ホーム](../../README.ja.md)** · **[📈 戦略](../strategies/README.md)** · **[🤖 トレードのための Claude](README.md)**
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 
