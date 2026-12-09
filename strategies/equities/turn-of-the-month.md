@@ -95,4 +95,6 @@ Ariel, R. A. (1987). *A Monthly Effect in Stock Returns.* Journal of Financial E
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
 
+<sub>🌐 English · [简体中文](../../zh-CN/strategies/equities/turn-of-the-month.md) · [日本語](../../ja/strategies/equities/turn-of-the-month.md)</sub>
+
 </div>

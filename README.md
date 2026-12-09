@@ -1,5 +1,7 @@
 <div align="center">
 
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 <a href="https://github.com/RitOnchain/awesome-claude-trading">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
@@ -161,5 +163,7 @@ Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit **@RitOnc
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain) [![Star](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&label=Star&logo=github)](https://github.com/RitOnchain/awesome-claude-trading)
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
+
+<sub>🌐 English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)</sub>
 
 </div>

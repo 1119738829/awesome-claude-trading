@@ -95,4 +95,6 @@ Var(X) = E[(X − μ)²],  σ_annual ≈ σ_daily · √252
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
 
+<sub>🌐 English · [简体中文](../zh-CN/foundations/probability.md) · [日本語](../ja/foundations/probability.md)</sub>
+
 </div>

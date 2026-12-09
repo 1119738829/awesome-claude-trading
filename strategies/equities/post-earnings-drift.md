@@ -83,4 +83,6 @@ Bernard, V. L. & Thomas, J. K. (1989). *Post-Earnings-Announcement Drift: Delaye
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
 
+<sub>🌐 English · [简体中文](../../zh-CN/strategies/equities/post-earnings-drift.md) · [日本語](../../ja/strategies/equities/post-earnings-drift.md)</sub>
+
 </div>

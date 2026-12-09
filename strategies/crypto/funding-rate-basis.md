@@ -83,4 +83,6 @@ He, S., Manela, A., Ross, O. & von Wachter, V. (2022). *Fundamentals of Perpetua
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
 
+<sub>🌐 English · [简体中文](../../zh-CN/strategies/crypto/funding-rate-basis.md) · [日本語](../../ja/strategies/crypto/funding-rate-basis.md)</sub>
+
 </div>
