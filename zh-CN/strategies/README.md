@@ -5,7 +5,7 @@
 
 # 📈 策略库
 
-**44 个策略**，均来自已发表的研究，用通俗语言重写，包含规则、所需数据、失效方式、原始论文、[hft.md](https://hft.md) 上的数学讲解、[quants.md](https://quants.md) 上的 Claude Code 工具，以及一键 **Ask Claude** 提示词。其中 **14** 个附带 [`code/`](../../code/README.md) 中可运行的 Python。
+**44 个策略**，均来自已发表的研究，用通俗语言重写，包含规则、所需数据、失效方式、原始论文、[hft.md](https://hft.md) 上的数学讲解、[quants.md](https://quants.md) 上的 Claude Code 工具，以及一键 **Ask Claude** 提示词。其中 **14** 个附带 [`code/`](../code/README.md) 中可运行的 Python。
 
 > [!IMPORTANT]
 > 论文里有效的策略只是一个**假设**，不是印钞机。在相信任何数字之前，请先阅读[回测陷阱](../backtesting/pitfalls.md)。

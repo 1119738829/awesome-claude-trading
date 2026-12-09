@@ -44,7 +44,7 @@ flowchart TD
 - 「エッジ」とは**コスト控除後**の、小さく再現性のある優位性です。公表されたエッジの多くは見た目より小さいものです。
 - 初期の最大のリスクは「間違った」戦略を選ぶことではなく、**自分を騙すこと**（悪いバックテスト）と**張りすぎ**（破産）です。
 
-**読む：**[戦略ファミリー早見表](../strategies/README.md#戦略ファミリー早見表) · [バックテストの 12 の落とし穴](../backtesting/pitfalls.md)（ざっと）· [用語集](../../glossary.md)
+**読む：**[戦略ファミリー早見表](../strategies/README.md#戦略ファミリー早見表) · [バックテストの 12 の落とし穴](../backtesting/pitfalls.md)（ざっと）· [用語集](../glossary.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E7%A7%81%E3%81%AF%E3%82%AF%E3%82%AA%E3%83%B3%E3%83%84%E3%83%88%E3%83%AC%E3%83%BC%E3%83%89%E3%81%AE%E3%81%BE%E3%81%A3%E3%81%9F%E3%81%8F%E3%81%AE%E5%88%9D%E5%BF%83%E8%80%85%E3%81%A7%E3%81%99%E3%80%82600%20%E5%AD%97%E4%BB%A5%E5%86%85%E3%81%A7%E3%80%81%E3%82%B7%E3%82%B9%E3%83%86%E3%83%9E%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%88%E3%83%AC%E3%83%BC%E3%83%89%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%E3%80%81%E3%80%8C%E3%82%A8%E3%83%83%E3%82%B8%E3%80%8D%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B%E3%80%81%E3%81%AA%E3%81%9C%E5%80%8B%E4%BA%BA%E3%83%88%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC%E3%81%AE%E5%A4%9A%E3%81%8F%E3%81%8C%E6%90%8D%E3%82%92%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8B%E3%80%81%E3%81%9D%E3%81%97%E3%81%A6%E4%B8%8A%E9%81%94%E3%81%99%E3%82%8B%E3%81%BE%E3%81%A7%E7%94%9F%E3%81%8D%E6%AE%8B%E3%82%8B%E4%BA%BA%E3%81%AE%E6%9C%80%E3%82%82%E5%A4%A7%E5%88%87%E3%81%AA%205%20%E3%81%A4%E3%81%AE%E7%BF%92%E6%85%A3%E3%82%92%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E5%B9%B3%E6%98%93%E3%81%AA%E8%A8%80%E8%91%89%E3%81%A8%E3%81%9F%E3%81%A8%E3%81%88%E3%82%92%201%20%E3%81%A4%E4%BD%BF%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)
 
@@ -81,8 +81,8 @@ flowchart TD
 
 - 商品：株式、ETF、先物、オプション、為替、パーペチュアル・スワップ。実際に何を買っているのか。
 - 単純リターンと対数リターン、調整済み価格、株式分割と配当（[hft.md の数式](https://hft.md/formulas/time-series/simple-vs-log-returns/)）
-- 無料データ：[データソース](../../tools/data-sources.md) · 証券会社/API：[証券会社と API](../../tools/brokers-and-apis.md)
-- Python の準備：[code/README.md](../../code/README.md)
+- 無料データ：[データソース](../tools/data-sources.md) · 証券会社/API：[証券会社と API](../tools/brokers-and-apis.md)
+- Python の準備：[code/README.md](../code/README.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=yfinance%20%E3%81%A8%20pandas%20%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%20SPY%E3%80%81TLT%E3%80%81GLD%20%E3%81%AE%2010%20%E5%B9%B4%E5%88%86%E3%81%AE%E6%97%A5%E6%AC%A1%E4%BE%A1%E6%A0%BC%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89%E3%81%97%E3%80%81%E6%97%A5%E6%AC%A1%E3%81%AE%E5%8D%98%E7%B4%94%E3%83%AA%E3%82%BF%E3%83%BC%E3%83%B3%E3%81%A8%E5%AF%BE%E6%95%B0%E3%83%AA%E3%82%BF%E3%83%BC%E3%83%B3%E3%80%81%E5%B9%B4%E7%8E%87%E3%83%9C%E3%83%A9%E3%83%86%E3%82%A3%E3%83%AA%E3%83%86%E3%82%A3%E3%80%81%E7%9B%B8%E9%96%A2%E8%A1%8C%E5%88%97%E3%80%81%E5%90%84%E8%B3%87%E7%94%A3%E3%81%AE%E6%9C%80%E5%A4%A7%E3%83%89%E3%83%AD%E3%83%BC%E3%83%80%E3%82%A6%E3%83%B3%E3%82%92%E8%A8%88%E7%AE%97%E3%81%97%E3%81%A6%E8%A6%8B%E3%82%84%E3%81%99%E3%81%84%E8%A1%A8%E3%81%A7%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B%E3%80%81%E5%88%9D%E5%BF%83%E8%80%85%E5%90%91%E3%81%91%E3%81%AE%20Python%20%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%82%92%E6%9B%B8%E3%81%84%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E5%90%84%E8%A1%8C%E3%81%AB%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E4%BB%98%E3%81%91%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E3%81%9D%E3%81%AE%E3%81%82%E3%81%A8%E3%80%81%E6%B3%A8%E6%84%8F%E3%81%99%E3%81%B9%E3%81%8D%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E7%BD%A0%EF%BC%88%E8%AA%BF%E6%95%B4%E3%80%81%E6%AC%A0%E6%90%8D%E3%80%81%E7%94%9F%E5%AD%98%E8%80%85%E3%83%90%E3%82%A4%E3%82%A2%E3%82%B9%E2%80%A6%EF%BC%89%E3%82%92%205%20%E3%81%A4%E6%8C%99%E3%81%92%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82)
 
@@ -172,11 +172,11 @@ flowchart TD
 
 ## 🎯 サイドクエスト：クオンツ面接
 
-Jane Street、Citadel、Optiver、HRT、SIG を目指すなら → **[面接対策](../../interview-prep/README.md)** と [hft.md 問題集](https://hft.md/questions/)（シミュレーター付きの実際の問題 50 問）、そして [Jane Street のリソース一覧](https://hft.md/jane-street/)。
+Jane Street、Citadel、Optiver、HRT、SIG を目指すなら → **[面接対策](../interview-prep/README.md)** と [hft.md 問題集](https://hft.md/questions/)（シミュレーター付きの実際の問題 50 問）、そして [Jane Street のリソース一覧](https://hft.md/jane-street/)。
 
 ## 🪙 サイドクエスト：オンチェーン・クオンツ
 
-暗号資産ネイティブなら → **[オンチェーン・クオンツ](../../onchain/README.md)**：資金調達率、ベーシス、AMM、MEV、オンチェーンデータ、予測市場。
+暗号資産ネイティブなら → **[オンチェーン・クオンツ](../onchain/README.md)**：資金調達率、ベーシス、AMM、MEV、オンチェーンデータ、予測市場。
 
 > [!TIP]
 > **気に入りましたか？** 𝕏 でほぼ毎日、無料のクオンツ / Claude トレード関連リソースを紹介しています。  

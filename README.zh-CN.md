@@ -14,7 +14,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
 [![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](zh-CN/strategies/README.md)
-[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.md)
+[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](zh-CN/code/README.md)
 [![Prompts](https://img.shields.io/badge/Claude_prompts-100-D97757?style=flat-square&logo=claude&logoColor=white)](zh-CN/claude/prompts.md)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
@@ -23,11 +23,11 @@
 
 **[🗺️ 学习路线](zh-CN/learning-map/README.md)** &nbsp;·&nbsp;
 **[📈 策略](zh-CN/strategies/README.md)** &nbsp;·&nbsp;
-**[🧪 代码](code/README.md)** &nbsp;·&nbsp;
+**[🧪 代码](zh-CN/code/README.md)** &nbsp;·&nbsp;
 **[🤖 Claude](zh-CN/claude/README.md)** &nbsp;·&nbsp;
 **[🧯 回测](zh-CN/backtesting/README.md)** &nbsp;·&nbsp;
-**[🪙 链上](onchain/README.md)** &nbsp;·&nbsp;
-**[🎯 面试](interview-prep/README.md)**
+**[🪙 链上](zh-CN/onchain/README.md)** &nbsp;·&nbsp;
+**[🎯 面试](zh-CN/interview-prep/README.md)**
 
 <sub>⭐ 如果对你有帮助，请给仓库点个 Star，让更多人看到；并在 X 上关注 <a href="https://x.com/RitOnchain">@RitOnchain</a>，几乎每天都有新的免费资源。</sub>
 
@@ -62,11 +62,11 @@
 | 我是…… | 从这里开始 | 然后 |
 |---|---|---|
 | 🌱 **完全新手** | [学习路线 → 第 0 阶段](zh-CN/learning-map/README.md#第-0-阶段--入门第-1-天) | [30 天计划](zh-CN/learning-map/30-day-plan.md) |
-| 🧑‍💻 **会编程但不懂市场** | [基础知识](zh-CN/foundations/README.md) | [运行你的第一个回测](code/README.md) |
+| 🧑‍💻 **会编程但不懂市场** | [基础知识](zh-CN/foundations/README.md) | [运行你的第一个回测](zh-CN/code/README.md) |
 | 📊 **交易员但不懂量化** | [策略库](zh-CN/strategies/README.md) | [回测陷阱](zh-CN/backtesting/pitfalls.md) |
 | 🤖 **为 Claude + 交易而来** | [用 Claude 做交易](zh-CN/claude/README.md) | [Claude Code 配置](zh-CN/claude/getting-started.md) |
-| 🎯 **准备量化面试** | [面试准备](interview-prep/README.md) | [hft.md 题库](https://hft.md/questions/) |
-| 🪙 **加密 / 链上原住民** | [链上量化](onchain/README.md) | [加密策略](zh-CN/strategies/crypto/README.md) |
+| 🎯 **准备量化面试** | [面试准备](zh-CN/interview-prep/README.md) | [hft.md 题库](https://hft.md/questions/) |
+| 🪙 **加密 / 链上原住民** | [链上量化](zh-CN/onchain/README.md) | [加密策略](zh-CN/strategies/crypto/README.md) |
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=%E8%AF%B7%E9%98%85%E8%AF%BB%20README.zh-CN.md%20%E5%92%8C%20zh-CN%2Flearning-map%2FREADME.md%E3%80%82%E7%84%B6%E5%90%8E%E8%BF%90%E8%A1%8C%20python%20code%2Fstrategies%2Ftime_series_momentum.py%20--synthetic%EF%BC%8C%E4%BD%9C%E4%B8%BA%E6%88%91%E7%9A%84%E9%87%8F%E5%8C%96%E5%AF%BC%E5%B8%88%EF%BC%8C%E9%80%90%E8%A1%8C%E8%AE%B2%E8%A7%A3%E4%BB%A3%E7%A0%81%E7%9A%84%E4%BD%9C%E7%94%A8%E3%80%82%E8%AE%B2%E8%A7%A3%E8%A6%81%E7%AE%80%E7%9F%AD%EF%BC%8C%E6%AF%8F%E4%B8%80%E6%AD%A5%E4%B9%8B%E5%90%8E%E9%97%AE%E6%88%91%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -99,14 +99,14 @@ flowchart LR
 - [学习路线](zh-CN/learning-map/README.md)：7 个阶段：学什么、在哪学、怎样算学完
 - [30 天计划](zh-CN/learning-map/30-day-plan.md)：每天专注一小时
 - [基础知识](zh-CN/foundations/README.md)：[概率](zh-CN/foundations/probability.md) · [统计](zh-CN/foundations/statistics.md) · [时间序列](zh-CN/foundations/time-series.md) · [机器学习](zh-CN/foundations/machine-learning.md) · [期权数学](zh-CN/foundations/options-math.md)
-- [术语表](glossary.md)：90+ 个术语的通俗解释，每个都链接到 hft.md 上的公式
+- [术语表](zh-CN/glossary.md)：90+ 个术语的通俗解释，每个都链接到 hft.md 上的公式
 
 ### 📈 策略（[完整策略库](zh-CN/strategies/README.md)）
 | | | |
 |---|---|---|
 | [📊 股票](zh-CN/strategies/equities/README.md) (20) | [🌍 多资产](zh-CN/strategies/multi-asset/README.md) (7) | [🛢️ 大宗商品](zh-CN/strategies/commodities/README.md) (3) |
 | [💱 外汇](zh-CN/strategies/currencies/README.md) (4) | [🎢 期权与波动率](zh-CN/strategies/options-volatility/README.md) (3) | [🪙 加密货币](zh-CN/strategies/crypto/README.md) (3) |
-| [⚡ 市场微观结构与高频](zh-CN/strategies/market-microstructure/README.md) (4) | [🧪 可运行代码](code/README.md) (13) | |
+| [⚡ 市场微观结构与高频](zh-CN/strategies/market-microstructure/README.md) (4) | [🧪 可运行代码](zh-CN/code/README.md) (13) | |
 
 ### 🧯 别骗自己
 - [回测](zh-CN/backtesting/README.md)：[12 个陷阱](zh-CN/backtesting/pitfalls.md) · [真正重要的指标](zh-CN/backtesting/metrics.md) · [上线前检查清单](zh-CN/backtesting/checklist.md)
@@ -119,12 +119,12 @@ flowchart LR
 - 在 Claude Code 中打开本仓库后可用的斜杠命令：`/learn` `/explain` `/backtest` `/quiz` `/critique`
 
 ### 🪙 链上与加密
-- [链上量化概览](onchain/README.md) · [DeFi 与 AMM](onchain/defi-and-amms.md) · [链上数据](onchain/onchain-data.md) · [预测市场](onchain/prediction-markets.md)
+- [链上量化概览](zh-CN/onchain/README.md) · [DeFi 与 AMM](zh-CN/onchain/defi-and-amms.md) · [链上数据](zh-CN/onchain/onchain-data.md) · [预测市场](zh-CN/onchain/prediction-markets.md)
 
 ### 🧰 工具与资源
-- [开源库](tools/README.md) · [数据源](tools/data-sources.md) · [券商与 API](tools/brokers-and-apis.md) · [付费终端的免费替代](tools/free-alternatives.md)
-- [书籍](learn/books.md) · [课程与视频](learn/courses-and-videos.md) · [博客、通讯与播客](learn/blogs-and-podcasts.md)
-- [🎯 量化面试准备](interview-prep/README.md)
+- [开源库](zh-CN/tools/README.md) · [数据源](zh-CN/tools/data-sources.md) · [券商与 API](zh-CN/tools/brokers-and-apis.md) · [付费终端的免费替代](zh-CN/tools/free-alternatives.md)
+- [书籍](zh-CN/learn/books.md) · [课程与视频](zh-CN/learn/courses-and-videos.md) · [博客、通讯与播客](zh-CN/learn/blogs-and-podcasts.md)
+- [🎯 量化面试准备](zh-CN/interview-prep/README.md)
 
 ---
 
@@ -144,7 +144,7 @@ flowchart LR
 
 ## 🙌 参与贡献
 
-发现了好论文、好工具或错误？请看 [CONTRIBUTING.md](CONTRIBUTING.md)。非常欢迎新增策略页面、修正事实、补充可运行示例，也欢迎改进中文翻译。
+发现了好论文、好工具或错误？请看 [CONTRIBUTING.md](zh-CN/CONTRIBUTING.md)。非常欢迎新增策略页面、修正事实、补充可运行示例，也欢迎改进中文翻译。
 
 ## ⭐ 支持
 
@@ -152,7 +152,7 @@ flowchart LR
 
 ## ⚖️ 许可与免责声明
 
-代码：MIT。文字内容：CC BY 4.0。欢迎分享和改编，只需注明 **@RitOnchain** 并附上链接。详见 [LICENSE](LICENSE) 和 [DISCLAIMER.md](DISCLAIMER.md)。**本仓库内容不构成任何投资建议。** 交易有亏损风险，请先用模拟盘。
+代码：MIT。文字内容：CC BY 4.0。欢迎分享和改编，只需注明 **@RitOnchain** 并附上链接。详见 [LICENSE](LICENSE) 和 [DISCLAIMER.md](zh-CN/DISCLAIMER.md)。**本仓库内容不构成任何投资建议。** 交易有亏损风险，请先用模拟盘。
 
 <sub>非官方社区项目，与 Anthropic 无关联，也未获其背书。Claude 及 Claude 标志是 Anthropic, PBC 的商标。</sub>
 

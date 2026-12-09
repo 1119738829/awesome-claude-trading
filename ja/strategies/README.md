@@ -5,7 +5,7 @@
 
 # 📈 戦略ライブラリ
 
-公開研究にもとづく **44 の戦略**を、平易な言葉で書き直しました。ルール、必要なデータ、失敗パターン、原論文、[hft.md](https://hft.md) の数学解説、[quants.md](https://quants.md) の Claude Code ツール、ワンクリックの **Ask Claude** プロンプト付き。そのうち **14** 個には [`code/`](../../code/README.md) に実行できる Python があります。
+公開研究にもとづく **44 の戦略**を、平易な言葉で書き直しました。ルール、必要なデータ、失敗パターン、原論文、[hft.md](https://hft.md) の数学解説、[quants.md](https://quants.md) の Claude Code ツール、ワンクリックの **Ask Claude** プロンプト付き。そのうち **14** 個には [`code/`](../code/README.md) に実行できる Python があります。
 
 > [!IMPORTANT]
 > 論文で機能した戦略は**仮説**であって、お金を刷る機械ではありません。数字を信じる前に[バックテストの落とし穴](../backtesting/pitfalls.md)を読んでください。

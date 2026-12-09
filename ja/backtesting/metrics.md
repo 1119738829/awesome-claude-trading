@@ -25,7 +25,7 @@
 
 ## 結果の表の読み方
 
-[`code/`](../../code/README.md) のスクリプトは、このような表を表示します（数値は例示）：
+[`code/`](../code/README.md) のスクリプトは、このような表を表示します（数値は例示）：
 
 ```
                                  years  CAGR %  Vol %  Sharpe  t-stat  MaxDD %  Hit rate %

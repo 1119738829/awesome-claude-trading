@@ -60,7 +60,7 @@ Ridge（L2）把系数向零收缩；Lasso（L1）把很多系数直接设为零
 
 - López de Prado，*Advances in Financial Machine Learning*（Wiley，2018）
 - Jansen，*Machine Learning for Algorithmic Trading*（Packt，第 2 版，2020）
-- 更多见[书籍](../../learn/books.md)和 [hft.md 量化书架](https://hft.md/quant-books/)
+- 更多见[书籍](../learn/books.md)和 [hft.md 量化书架](https://hft.md/quant-books/)
 
 ---
 

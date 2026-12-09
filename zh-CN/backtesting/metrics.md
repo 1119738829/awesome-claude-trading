@@ -25,7 +25,7 @@
 
 ## 如何阅读结果表
 
-[`code/`](../../code/README.md) 中的脚本会打印这样一张表（数字仅为示例）：
+[`code/`](../code/README.md) 中的脚本会打印这样一张表（数字仅为示例）：
 
 ```
                                  years  CAGR %  Vol %  Sharpe  t-stat  MaxDD %  Hit rate %

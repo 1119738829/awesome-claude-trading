@@ -22,13 +22,13 @@
 
 ## 第 2 周 · 统计与 Python
 
-- [ ] **第 8 天**：安装 Python 并运行你的第一个脚本：[code/README.md](../../code/README.md)。
+- [ ] **第 8 天**：安装 Python 并运行你的第一个脚本：[code/README.md](../code/README.md)。
 - [ ] **第 9 天**：[大数定律与中心极限定理](https://hft.md/learn/lln-clt/)。为什么一个幸运的年份什么也证明不了。
 - [ ] **第 10 天**：[置信区间](https://hft.md/learn/confidence-intervals/) + [t 统计量](https://hft.md/formulas/statistics/t-statistic/)。
 - [ ] **第 11 天**：[回归](https://hft.md/learn/regression/)。用 Python 计算一只股票的贝塔。
-- [ ] **第 12 天**：数据日：[数据源](../../tools/data-sources.md)。下载 SPY、TLT、GLD；计算收益、波动率、相关性、回撤。
+- [ ] **第 12 天**：数据日：[数据源](../tools/data-sources.md)。下载 SPY、TLT、GLD；计算收益、波动率、相关性、回撤。
 - [ ] **第 13 天**：[时间序列基础](../foundations/time-series.md)：自相关、均值回归、波动率聚集。
-- [ ] **第 14 天**：复习和休息。浏览[术语表](../../glossary.md)。
+- [ ] **第 14 天**：复习和休息。浏览[术语表](../glossary.md)。
 
 ## 第 3 周 · 策略
 

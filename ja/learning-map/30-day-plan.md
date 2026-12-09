@@ -22,13 +22,13 @@
 
 ## 第 2 週 · 統計と Python
 
-- [ ] **8 日目**：Python をインストールし、最初のスクリプトを実行：[code/README.md](../../code/README.md)。
+- [ ] **8 日目**：Python をインストールし、最初のスクリプトを実行：[code/README.md](../code/README.md)。
 - [ ] **9 日目**：[大数の法則と中心極限定理](https://hft.md/learn/lln-clt/)。1 年の幸運が何も証明しない理由。
 - [ ] **10 日目**：[信頼区間](https://hft.md/learn/confidence-intervals/) + [t 統計量](https://hft.md/formulas/statistics/t-statistic/)。
 - [ ] **11 日目**：[回帰](https://hft.md/learn/regression/)。Python で株のベータを計算する。
-- [ ] **12 日目**：データの日：[データソース](../../tools/data-sources.md)。SPY、TLT、GLD をダウンロードし、リターン、ボラティリティ、相関、ドローダウンを計算。
+- [ ] **12 日目**：データの日：[データソース](../tools/data-sources.md)。SPY、TLT、GLD をダウンロードし、リターン、ボラティリティ、相関、ドローダウンを計算。
 - [ ] **13 日目**：[時系列の基礎](../foundations/time-series.md)：自己相関、平均回帰、ボラティリティ・クラスタリング。
-- [ ] **14 日目**：復習と休息。[用語集](../../glossary.md)に目を通す。
+- [ ] **14 日目**：復習と休息。[用語集](../glossary.md)に目を通す。
 
 ## 第 3 週 · 戦略
 

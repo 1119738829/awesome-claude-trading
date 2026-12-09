@@ -44,7 +44,7 @@ flowchart TD
 - 「优势」（edge）是**扣除成本后**一个小而可重复的优势。大多数公开发表的优势都比看起来小。
 - 新手最大的风险是**自欺欺人**（糟糕的回测）和**仓位过大**（爆仓），而不是选「错」了策略。
 
-**阅读：**[策略家族一览](../strategies/README.md#策略家族一览) · [12 个回测陷阱](../backtesting/pitfalls.md)（浏览即可）· [术语表](../../glossary.md)
+**阅读：**[策略家族一览](../strategies/README.md#策略家族一览) · [12 个回测陷阱](../backtesting/pitfalls.md)（浏览即可）· [术语表](../glossary.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E6%88%91%E6%98%AF%E9%87%8F%E5%8C%96%E4%BA%A4%E6%98%93%E7%9A%84%E5%AE%8C%E5%85%A8%E6%96%B0%E6%89%8B%E3%80%82%E8%AF%B7%E7%94%A8%E4%B8%8D%E8%B6%85%E8%BF%87%20600%20%E5%AD%97%E8%A7%A3%E9%87%8A%EF%BC%9A%E4%BB%80%E4%B9%88%E6%98%AF%E7%B3%BB%E7%BB%9F%E5%8C%96%E4%BA%A4%E6%98%93%EF%BC%8C%E4%BB%80%E4%B9%88%E6%98%AF%E3%80%8C%E4%BC%98%E5%8A%BF%E3%80%8D%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%A4%9A%E6%95%B0%E6%95%A3%E6%88%B7%E4%BA%8F%E9%92%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E9%82%A3%E4%BA%9B%E5%9D%9A%E6%8C%81%E5%BE%97%E5%A4%9F%E4%B9%85%E3%80%81%E6%9C%80%E7%BB%88%E5%8F%98%E5%BC%BA%E7%9A%84%E4%BA%BA%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%205%20%E4%B8%AA%E4%B9%A0%E6%83%AF%E3%80%82%E7%94%A8%E9%80%9A%E4%BF%97%E8%AF%AD%E8%A8%80%E5%92%8C%E4%B8%80%E4%B8%AA%E6%AF%94%E5%96%BB%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
@@ -81,8 +81,8 @@ flowchart TD
 
 - 交易品种：股票、ETF、期货、期权、外汇、永续合约。你实际买的是什么。
 - 简单收益与对数收益、复权价格、拆股与分红（[hft.md 公式](https://hft.md/formulas/time-series/simple-vs-log-returns/)）
-- 免费数据：[数据源](../../tools/data-sources.md) · 券商/API：[券商与 API](../../tools/brokers-and-apis.md)
-- 配置 Python：[code/README.md](../../code/README.md)
+- 免费数据：[数据源](../tools/data-sources.md) · 券商/API：[券商与 API](../tools/brokers-and-apis.md)
+- 配置 Python：[code/README.md](../code/README.md)
 
 [![Ask Claude](https://img.shields.io/badge/Ask_Claude-→-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/new?q=%E5%86%99%E4%B8%80%E4%B8%AA%E9%80%82%E5%90%88%E6%96%B0%E6%89%8B%E7%9A%84%20Python%20%E8%84%9A%E6%9C%AC%EF%BC%9A%E7%94%A8%20yfinance%20%E5%92%8C%20pandas%20%E4%B8%8B%E8%BD%BD%20SPY%E3%80%81TLT%20%E5%92%8C%20GLD%20%E5%8D%81%E5%B9%B4%E7%9A%84%E6%97%A5%E5%BA%A6%E4%BB%B7%E6%A0%BC%EF%BC%8C%E8%AE%A1%E7%AE%97%E6%AF%8F%E6%97%A5%E7%AE%80%E5%8D%95%E6%94%B6%E7%9B%8A%E5%92%8C%E5%AF%B9%E6%95%B0%E6%94%B6%E7%9B%8A%E3%80%81%E5%B9%B4%E5%8C%96%E6%B3%A2%E5%8A%A8%E7%8E%87%E3%80%81%E7%9B%B8%E5%85%B3%E7%9F%A9%E9%98%B5%E5%92%8C%E5%90%84%E8%87%AA%E7%9A%84%E6%9C%80%E5%A4%A7%E5%9B%9E%E6%92%A4%EF%BC%8C%E5%B9%B6%E6%89%93%E5%8D%B0%E6%88%90%E6%95%B4%E6%B4%81%E7%9A%84%E8%A1%A8%E6%A0%BC%E3%80%82%E6%AF%8F%E4%B8%80%E8%A1%8C%E9%83%BD%E5%8A%A0%E6%B3%A8%E9%87%8A%E3%80%82%E7%84%B6%E5%90%8E%E5%88%97%E5%87%BA%E6%88%91%E5%BA%94%E8%AF%A5%E6%B3%A8%E6%84%8F%E7%9A%84%205%20%E4%B8%AA%E6%95%B0%E6%8D%AE%E9%99%B7%E9%98%B1%EF%BC%88%E5%A4%8D%E6%9D%83%E3%80%81%E7%BC%BA%E5%8F%A3%E3%80%81%E5%B9%B8%E5%AD%98%E8%80%85%E5%81%8F%E5%B7%AE%E2%80%A6%E2%80%A6%EF%BC%89%E3%80%82%E8%AF%B7%E7%94%A8%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%E5%9B%9E%E7%AD%94%E3%80%82)
 
@@ -172,11 +172,11 @@ flowchart TD
 
 ## 🎯 支线任务：量化面试
 
-目标是 Jane Street、Citadel、Optiver、HRT、SIG？→ **[面试准备](../../interview-prep/README.md)**，加上 [hft.md 题库](https://hft.md/questions/)（50 道真题和模拟器）以及 [Jane Street 资源清单](https://hft.md/jane-street/)。
+目标是 Jane Street、Citadel、Optiver、HRT、SIG？→ **[面试准备](../interview-prep/README.md)**，加上 [hft.md 题库](https://hft.md/questions/)（50 道真题和模拟器）以及 [Jane Street 资源清单](https://hft.md/jane-street/)。
 
 ## 🪙 支线任务：链上量化
 
-加密原住民？→ **[链上量化](../../onchain/README.md)**：资金费率、基差、AMM、MEV、链上数据和预测市场。
+加密原住民？→ **[链上量化](../onchain/README.md)**：资金费率、基差、AMM、MEV、链上数据和预测市场。
 
 > [!TIP]
 > **喜欢吗？** 我几乎每天都在 𝕏 上分享新的免费量化 / Claude 交易资源。  

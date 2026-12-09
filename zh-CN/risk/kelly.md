@@ -46,7 +46,7 @@
 
 ## 它出现在哪里
 
-- [预测市场](../../onchain/prediction-markets.md)中的仓位（根据你的概率优势使用分数凯利）
+- [预测市场](../onchain/prediction-markets.md)中的仓位（根据你的概率优势使用分数凯利）
 - [风险平价](../strategies/multi-asset/risk-parity.md)中的杠杆决策
 - 面试经典题：见 [hft.md 题库](https://hft.md/questions/)
 

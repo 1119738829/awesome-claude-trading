@@ -46,7 +46,7 @@
 
 ## どこで出てくるか
 
-- [予測市場](../../onchain/prediction-markets.md)でのサイズ決め（自分の確率のエッジにフラクショナル・ケリー）
+- [予測市場](../onchain/prediction-markets.md)でのサイズ決め（自分の確率のエッジにフラクショナル・ケリー）
 - [リスクパリティ](../strategies/multi-asset/risk-parity.md)でのレバレッジの判断
 - 面接の定番問題：[hft.md 問題集](https://hft.md/questions/)を参照
 

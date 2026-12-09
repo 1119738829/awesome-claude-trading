@@ -14,7 +14,7 @@
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://github.com/RitOnchain/awesome-claude-trading)
 [![Stars](https://img.shields.io/github/stars/RitOnchain/awesome-claude-trading?style=flat-square&logo=github&color=D97757)](https://github.com/RitOnchain/awesome-claude-trading/stargazers)
 [![Strategies](https://img.shields.io/badge/strategies-44-D97757?style=flat-square)](ja/strategies/README.md)
-[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](code/README.md)
+[![Backtests](https://img.shields.io/badge/runnable_backtests-13-D97757?style=flat-square&logo=python&logoColor=white)](ja/code/README.md)
 [![Prompts](https://img.shields.io/badge/Claude_prompts-100-D97757?style=flat-square&logo=claude&logoColor=white)](ja/claude/prompts.md)
 
 [![Follow @RitOnchain](https://img.shields.io/badge/Follow-@RitOnchain-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=RitOnchain)
@@ -23,11 +23,11 @@
 
 **[🗺️ 学習マップ](ja/learning-map/README.md)** &nbsp;·&nbsp;
 **[📈 戦略](ja/strategies/README.md)** &nbsp;·&nbsp;
-**[🧪 コード](code/README.md)** &nbsp;·&nbsp;
+**[🧪 コード](ja/code/README.md)** &nbsp;·&nbsp;
 **[🤖 Claude](ja/claude/README.md)** &nbsp;·&nbsp;
 **[🧯 バックテスト](ja/backtesting/README.md)** &nbsp;·&nbsp;
-**[🪙 オンチェーン](onchain/README.md)** &nbsp;·&nbsp;
-**[🎯 面接対策](interview-prep/README.md)**
+**[🪙 オンチェーン](ja/onchain/README.md)** &nbsp;·&nbsp;
+**[🎯 面接対策](ja/interview-prep/README.md)**
 
 <sub>⭐ 役に立ったらスターをお願いします（他の人が見つけやすくなります）。X で <a href="https://x.com/RitOnchain">@RitOnchain</a> をフォローすると、ほぼ毎日新しい無料リソースが届きます。</sub>
 
@@ -62,11 +62,11 @@
 | 私は… | まずはここ | 次に |
 |---|---|---|
 | 🌱 **まったくの初心者** | [学習マップ → ステージ 0](ja/learning-map/README.md#ステージ-0--オリエンテーション1-日目) | [30 日プラン](ja/learning-map/30-day-plan.md) |
-| 🧑‍💻 **プログラマーだが市場は初めて** | [基礎](ja/foundations/README.md) | [最初のバックテストを実行](code/README.md) |
+| 🧑‍💻 **プログラマーだが市場は初めて** | [基礎](ja/foundations/README.md) | [最初のバックテストを実行](ja/code/README.md) |
 | 📊 **トレーダーだがクオンツは初めて** | [戦略ライブラリ](ja/strategies/README.md) | [バックテストの落とし穴](ja/backtesting/pitfalls.md) |
 | 🤖 **Claude × トレードに興味がある** | [トレードのための Claude](ja/claude/README.md) | [Claude Code のセットアップ](ja/claude/getting-started.md) |
-| 🎯 **クオンツ面接の準備中** | [面接対策](interview-prep/README.md) | [hft.md 問題集](https://hft.md/questions/) |
-| 🪙 **暗号資産 / オンチェーン派** | [オンチェーン・クオンツ](onchain/README.md) | [暗号資産の戦略](ja/strategies/crypto/README.md) |
+| 🎯 **クオンツ面接の準備中** | [面接対策](ja/interview-prep/README.md) | [hft.md 問題集](https://hft.md/questions/) |
+| 🪙 **暗号資産 / オンチェーン派** | [オンチェーン・クオンツ](ja/onchain/README.md) | [暗号資産の戦略](ja/strategies/crypto/README.md) |
 
 [![Open in Claude Code](https://img.shields.io/badge/Open_in_Claude_Code-→-191919?style=for-the-badge&logo=claude&logoColor=D97757)](https://claude.ai/code/new?q=README.ja.md%20%E3%81%A8%20ja%2Flearning-map%2FREADME.md%20%E3%82%92%E8%AA%AD%E3%82%93%E3%81%A7%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%AC%A1%E3%81%AB%20python%20code%2Fstrategies%2Ftime_series_momentum.py%20--synthetic%20%E3%82%92%E5%AE%9F%E8%A1%8C%E3%81%97%E3%80%81%E7%A7%81%E3%81%AE%E3%82%AF%E3%82%AA%E3%83%B3%E3%83%84%E8%AC%9B%E5%B8%AB%E3%81%A8%E3%81%97%E3%81%A6%E3%80%81%E3%82%B3%E3%83%BC%E3%83%89%E3%81%8C%E4%BD%95%E3%82%92%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%82%92%201%20%E8%A1%8C%E3%81%9A%E3%81%A4%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E8%AA%AC%E6%98%8E%E3%81%AF%E7%9F%AD%E3%81%8F%E3%81%97%E3%80%81%E5%90%84%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%81%AE%E5%BE%8C%E3%81%AB%201%20%E3%81%A4%E8%B3%AA%E5%95%8F%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%A7%E7%AD%94%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82&repo=RitOnchain%2Fawesome-claude-trading)
 
@@ -99,14 +99,14 @@ flowchart LR
 - [学習マップ](ja/learning-map/README.md)：7 つのステージ。何を、どこで学び、どうなれば完了か
 - [30 日プラン](ja/learning-map/30-day-plan.md)：1 日 1 時間の集中学習
 - [基礎](ja/foundations/README.md)：[確率](ja/foundations/probability.md) · [統計](ja/foundations/statistics.md) · [時系列](ja/foundations/time-series.md) · [機械学習](ja/foundations/machine-learning.md) · [オプションの数学](ja/foundations/options-math.md)
-- [用語集](glossary.md)：90 以上の用語をやさしく解説。各用語は hft.md の数式にリンク
+- [用語集](ja/glossary.md)：90 以上の用語をやさしく解説。各用語は hft.md の数式にリンク
 
 ### 📈 戦略（[戦略ライブラリ全体](ja/strategies/README.md)）
 | | | |
 |---|---|---|
 | [📊 株式](ja/strategies/equities/README.md) (20) | [🌍 マルチアセット](ja/strategies/multi-asset/README.md) (7) | [🛢️ コモディティ](ja/strategies/commodities/README.md) (3) |
 | [💱 為替](ja/strategies/currencies/README.md) (4) | [🎢 オプションとボラティリティ](ja/strategies/options-volatility/README.md) (3) | [🪙 暗号資産](ja/strategies/crypto/README.md) (3) |
-| [⚡ マーケットマイクロストラクチャーと HFT](ja/strategies/market-microstructure/README.md) (4) | [🧪 実行できるコード](code/README.md) (13) | |
+| [⚡ マーケットマイクロストラクチャーと HFT](ja/strategies/market-microstructure/README.md) (4) | [🧪 実行できるコード](ja/code/README.md) (13) | |
 
 ### 🧯 自分を騙さないために
 - [バックテスト](ja/backtesting/README.md)：[12 の落とし穴](ja/backtesting/pitfalls.md) · [本当に重要な指標](ja/backtesting/metrics.md) · [事前チェックリスト](ja/backtesting/checklist.md)
@@ -119,12 +119,12 @@ flowchart LR
 - このリポジトリを Claude Code で開くと使えるスラッシュコマンド：`/learn` `/explain` `/backtest` `/quiz` `/critique`
 
 ### 🪙 オンチェーンと暗号資産
-- [オンチェーン・クオンツ概要](onchain/README.md) · [DeFi と AMM](onchain/defi-and-amms.md) · [オンチェーンデータ](onchain/onchain-data.md) · [予測市場](onchain/prediction-markets.md)
+- [オンチェーン・クオンツ概要](ja/onchain/README.md) · [DeFi と AMM](ja/onchain/defi-and-amms.md) · [オンチェーンデータ](ja/onchain/onchain-data.md) · [予測市場](ja/onchain/prediction-markets.md)
 
 ### 🧰 ツールとリソース
-- [オープンソースライブラリ](tools/README.md) · [データソース](tools/data-sources.md) · [証券会社と API](tools/brokers-and-apis.md) · [有料ターミナルの無料代替](tools/free-alternatives.md)
-- [書籍](learn/books.md) · [講座と動画](learn/courses-and-videos.md) · [ブログ・ニュースレター・ポッドキャスト](learn/blogs-and-podcasts.md)
-- [🎯 クオンツ面接対策](interview-prep/README.md)
+- [オープンソースライブラリ](ja/tools/README.md) · [データソース](ja/tools/data-sources.md) · [証券会社と API](ja/tools/brokers-and-apis.md) · [有料ターミナルの無料代替](ja/tools/free-alternatives.md)
+- [書籍](ja/learn/books.md) · [講座と動画](ja/learn/courses-and-videos.md) · [ブログ・ニュースレター・ポッドキャスト](ja/learn/blogs-and-podcasts.md)
+- [🎯 クオンツ面接対策](ja/interview-prep/README.md)
 
 ---
 
@@ -144,7 +144,7 @@ flowchart LR
 
 ## 🙌 コントリビュート
 
-良い論文やツール、間違いを見つけたら [CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。戦略ページの追加、事実の修正、実行できるサンプルの追加、そして日本語訳の改善も大歓迎です。
+良い論文やツール、間違いを見つけたら [CONTRIBUTING.md](ja/CONTRIBUTING.md) をご覧ください。戦略ページの追加、事実の修正、実行できるサンプルの追加、そして日本語訳の改善も大歓迎です。
 
 ## ⭐ 応援
 
@@ -152,7 +152,7 @@ flowchart LR
 
 ## ⚖️ ライセンスと免責事項
 
-コード：MIT。文章コンテンツ：CC BY 4.0。共有・改変は自由です。**@RitOnchain** のクレジットとリンクを記載してください。詳しくは [LICENSE](LICENSE) と [DISCLAIMER.md](DISCLAIMER.md) をご覧ください。**本リポジトリの内容は投資助言ではありません。** トレードには損失のリスクがあります。まずはペーパートレードから始めましょう。
+コード：MIT。文章コンテンツ：CC BY 4.0。共有・改変は自由です。**@RitOnchain** のクレジットとリンクを記載してください。詳しくは [LICENSE](LICENSE) と [DISCLAIMER.md](ja/DISCLAIMER.md) をご覧ください。**本リポジトリの内容は投資助言ではありません。** トレードには損失のリスクがあります。まずはペーパートレードから始めましょう。
 
 <sub>非公式のコミュニティプロジェクトであり、Anthropic とは提携しておらず、承認も受けていません。Claude および Claude のロゴは Anthropic, PBC の商標です。</sub>
 

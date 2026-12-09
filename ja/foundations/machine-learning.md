@@ -60,7 +60,7 @@ Ridge（L2）は係数をゼロに向けて縮め、Lasso（L1）は多くの係
 
 - López de Prado『Advances in Financial Machine Learning』（Wiley、2018）
 - Jansen『Machine Learning for Algorithmic Trading』（Packt、第 2 版 2020）
-- そのほかは[書籍](../../learn/books.md)と [hft.md のクオンツ本棚](https://hft.md/quant-books/)で
+- そのほかは[書籍](../learn/books.md)と [hft.md のクオンツ本棚](https://hft.md/quant-books/)で
 
 ---
 
