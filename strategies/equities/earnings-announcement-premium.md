@@ -83,4 +83,6 @@ Barber, B. M., De George, E. T., Lehavy, R. & Trueman, B. (2013). *The Earnings 
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
 
+<sub>🌐 English · [简体中文](../../zh-CN/strategies/equities/earnings-announcement-premium.md) · [日本語](../../ja/strategies/equities/earnings-announcement-premium.md)</sub>
+
 </div>

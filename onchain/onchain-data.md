@@ -49,4 +49,6 @@ More in [data sources](../tools/data-sources.md#crypto--on-chain).
 
 <sub>Made by <a href="https://x.com/RitOnchain">@RitOnchain</a> · learn the maths at <a href="https://hft.md">hft.md</a> · Claude Code trading tools at <a href="https://quants.md">quants.md</a> · educational only, not financial advice</sub>
 
+<sub>🌐 English · [简体中文](../zh-CN/onchain/onchain-data.md) · [日本語](../ja/onchain/onchain-data.md)</sub>
+
 </div>
